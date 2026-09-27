@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ante",
+  "version": "${version}",
+  "name": "Anvil Never Too Expensive",
+  "description": "Removes the anvil level cap (Too Expensive!). Repair/rename/enchant as long as you can afford the XP cost. Port to 26.3.",
+  "authors": ["tinytransfem"],
+  "contact": {
+    "sources": "https://github.com/tinytransfem/AnvilNeverTooExpensive"
+  },
+  "license": "GPL-3.0-or-later",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["gay.ttf.ante.AnteMod"]
+  },
+  "mixins": ["ante.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
