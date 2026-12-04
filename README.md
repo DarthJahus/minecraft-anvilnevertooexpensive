@@ -1,5 +1,5 @@
 # Anvil Never Too Expensive (ANTE)
-**Fork** of [tinytransfem/AnvilNeverTooExpensive](https://github.com/tinytransfem/AnvilNeverTooExpensive), adapted for **Minecraft 26.3** (Fabric).
+**Fork** of [tinytransfem/AnvilNeverTooExpensive](https://github.com/tinytransfem/AnvilNeverTooExpensive), adapted for **Minecraft 26.3**.
 
 [![Modrinth](https://img.shields.io/modrinth/dt/jahus-ante-updated?logo=modrinth&label=Modrinth)](https://modrinth.com/datapack/jahus-ante-updated)
 [![CurseForge](https://img.shields.io/curseforge/dt/1759907?logo=curseforge&label=CurseForge)](https://www.curseforge.com/projects/1759907)

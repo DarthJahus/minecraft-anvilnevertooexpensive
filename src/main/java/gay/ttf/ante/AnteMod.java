@@ -1,15 +1,16 @@
 package gay.ttf.ante;
 
-import net.fabricmc.api.ModInitializer;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.common.Mod;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-public class AnteMod implements ModInitializer {
+@Mod(AnteMod.MOD_ID)
+public class AnteMod {
 	public static final String MOD_ID = "ante";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
-	@Override
-	public void onInitialize() {
+	public void AnteMod(IEventBus modBus) {
 		LOGGER.info("Anvil Never Too Expensive — level cap removed");
 	}
 }
