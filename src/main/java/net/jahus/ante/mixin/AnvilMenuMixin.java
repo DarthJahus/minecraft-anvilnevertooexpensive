@@ -1,4 +1,4 @@
-package gay.ttf.ante.mixin;
+package net.jahus.ante.mixin;
 
 import net.minecraft.world.inventory.AnvilMenu;
 import org.spongepowered.asm.mixin.Mixin;

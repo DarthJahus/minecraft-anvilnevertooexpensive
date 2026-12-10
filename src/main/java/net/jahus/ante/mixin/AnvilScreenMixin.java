@@ -1,4 +1,4 @@
-package gay.ttf.ante.mixin;
+package net.jahus.ante.mixin;
 
 import net.minecraft.client.gui.screens.inventory.AnvilScreen;
 import org.spongepowered.asm.mixin.Mixin;
